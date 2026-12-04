@@ -1,4 +1,5 @@
-// Boost X entry: copies POSTS.json to the output directory and exits 0.
+// Boost X entry (4 Dec 2026): copies POSTS.json to the output directory and exits 0.
+// The four quote posts listed in POSTS.json are the entry; nothing else is scored.
 import { copyFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 
